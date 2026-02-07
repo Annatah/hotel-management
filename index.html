@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Grand Palace Hotel</h1>
+        <nav>
+            <a href="#rooms">Rooms</a>
+            <a href="#booking">Booking</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to Luxury & Comfort</h2>
+        <p>Book your stay with us today</p>
+    </section>
+
+    <section id="rooms" class="section">
+        <h2>Our Rooms</h2>
+        <div class="room-container">
+            <div class="room">
+                <h3>Single Room</h3>
+                <p>₹2000 / Night</p>
+            </div>
+            <div class="room">
+                <h3>Double Room</h3>
+                <p>₹3500 / Night</p>
+            </div>
+            <div class="room">
+                <h3>Deluxe Room</h3>
+                <p>₹5000 / Night</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="section">
+        <h2>Book a Room</h2>
+        <form class="booking-form">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <select required>
+                <option value="">Select Room Type</option>
+                <option>Single</option>
+                <option>Double</option>
+                <option>Deluxe</option>
+            </select>
+            <input type="date" required>
+            <input type="date" required>
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Email: info@grandpalace.com</p>
+        <p>Phone: +91 98765 43210</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Grand Palace Hotel. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
